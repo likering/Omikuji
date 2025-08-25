@@ -12,3 +12,4 @@ C:\Users\liker\source\repos\Omikuji\Omikuji\obj\Debug\net8.0\refint\Omikuji.dll
 C:\Users\liker\source\repos\Omikuji\Omikuji\obj\Debug\net8.0\Omikuji.pdb
 C:\Users\liker\source\repos\Omikuji\Omikuji\obj\Debug\net8.0\Omikuji.genruntimeconfig.cache
 C:\Users\liker\source\repos\Omikuji\Omikuji\obj\Debug\net8.0\ref\Omikuji.dll
+C:\Users\liker\source\repos\Omikuji\Omikuji\obj\Debug\net8.0\Omikuji.sourcelink.json
